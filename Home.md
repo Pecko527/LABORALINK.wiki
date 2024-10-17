@@ -1,11 +1,11 @@
-# 1. Introducción
-Nuestra red social laboralink es una plataforma dedicada al ámbito profesional y empresarial que busca establecer conexiones,compartir conocimientos, encontrar empleo o contratar talento. Labora link permite a los usuarios crear un perfil donde pueda destacar experiencias laborales, habilidades y logros, facilitando una red de contacto, también ofrece una función de crear publicación y posibilidad de seguir empresas, lo que lo hace una plataforma optima para el desarrollo profesional.
+# PROYECTO LABORALINK
 
-# 1.1 Propósito
-El propósito de laboralink es agilizar la búsqueda y el contacto de usuarios hacia empresas y viceversa, facilitando la búsqueda de empleo
+# INTEGRANTES
+* Juan Sebastián Estacio juan.estacioenri@campusucc.edu.co
+* Andres Fernando Agreda andres.agredab@campusucc.edu.co
+* Miguel Angel Pantoja miguel.pantojag@campusucc.edu.co
 
-# 1.2 Audiencia
-Usuarios y empresas
+# LABORALINK
+Proyecto Laboralink
 
-# 1.3 Convenciones 
- N/A
+Universidad Cooperativa de Colombia Campus Pasto. 2024
