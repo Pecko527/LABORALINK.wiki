@@ -11,4 +11,5 @@ Proyecto Laboralink
 Universidad Cooperativa de Colombia Campus Pasto. 2024
 
 # INDICE
-1. 
+1. Introducción
+2. Descripción general
