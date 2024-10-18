@@ -13,3 +13,4 @@ Universidad Cooperativa de Colombia Campus Pasto. 2024
 # INDICE
 1. Introducción
 2. Descripción general
+3. Requerimientos de interfaces externas
