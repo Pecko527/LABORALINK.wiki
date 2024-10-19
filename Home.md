@@ -14,3 +14,4 @@ Universidad Cooperativa de Colombia Campus Pasto. 2024
 1. Introducción
 2. Descripción general
 3. Requerimientos de interfaces externas
+4. Características del Sistema
